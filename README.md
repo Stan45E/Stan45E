@@ -14,10 +14,6 @@
 
 ---
 
-## 👨‍💻 About Me
-
-I'm a **Senior Systems Analyst** based in Bengaluru with **5+ years** of experience keeping enterprise IT environments secure, automated, and running at scale. I don't just manage infrastructure — I build the systems that monitor, automate, and improve it.
-
 I build **local-first AI tools**, **open-source safety/governance workflows**, and **practical automation** designed to run efficiently on minimal hardware.
 
 ### 🚀 Featured Projects
@@ -31,6 +27,11 @@ I build **local-first AI tools**, **open-source safety/governance workflows**, a
 - **Interests:** AI safety & evaluation, provenance metadata, digital public goods, and self-hosted open-source infrastructure
 
 ### 🤝 Open to Collaborate
+
+## 👨‍💻 About Me
+
+I'm a **Senior Systems Analyst** based in Bengaluru with **5+ years** of experience keeping enterprise IT environments secure, automated, and running at scale. I don't just manage infrastructure — I build the systems that monitor, automate, and improve it.
+
 Always looking to contribute to **open-source AI safety, evaluation, and privacy tooling**—and open to collaborating on public-sector or governance projects.
 
 - 🏢 Currently at **Jec Adiuvo India Pvt Ltd** — managing IT across India, Ireland & UK
