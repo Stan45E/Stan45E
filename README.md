@@ -18,6 +18,21 @@
 
 I'm a **Senior Systems Analyst** based in Bengaluru with **5+ years** of experience keeping enterprise IT environments secure, automated, and running at scale. I don't just manage infrastructure — I build the systems that monitor, automate, and improve it.
 
+I build **local-first AI tools**, **open-source safety/governance workflows**, and **practical automation** designed to run efficiently on minimal hardware.
+
+### 🚀 Featured Projects
+- **[safe-media-guard](https://github.com/Stan45E/safe-media-guard)** — Lightweight Python AI safety toolkit for local PII redaction (email, phone, PAN, 12-digit IDs), lossless FFmpeg provenance metadata tagging, and automated `pytest` CI.
+- **[micro-tools-site](https://github.com/Stan45E/micro-tools-site)** — Fast, privacy-first browser micro-tools running client-side with zero server tracking.
+- **[Endpoint_Blind_Internet_Test](https://github.com/Stan45E/Endpoint_Blind_Internet_Test)** — PowerShell diagnostic utility for rapid network & endpoint troubleshooting.
+
+### 🛠️ Focus & Stack
+- **Languages:** Python, TypeScript, JavaScript, HTML/CSS, PowerShell
+- **AI & Tooling:** Ollama (Llama 3 / Qwen-Coder), Hugging Face `diffusers`, Google Colab, FFmpeg, `pytest`, GitHub Actions
+- **Interests:** AI safety & evaluation, provenance metadata, digital public goods, and self-hosted open-source infrastructure
+
+### 🤝 Open to Collaborate
+Always looking to contribute to **open-source AI safety, evaluation, and privacy tooling**—and open to collaborating on public-sector or governance projects.
+
 - 🏢 Currently at **Jec Adiuvo India Pvt Ltd** — managing IT across India, Ireland & UK
 - 🔧 I build internal tools: monitoring platforms, knowledge bases, automation scripts
 - 🛡️ Passionate about **security**, **ISO 27001 compliance**, and **endpoint governance**
